@@ -10,3 +10,5 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-patch", "version-update:semver-major"]
+      # mdsvex-enhanced-images@0.3.3 strictly requires peer @sveltejs/enhanced-img@^0.4.4
+      - dependency-name: "@sveltejs/enhanced-img"
