@@ -149,9 +149,9 @@
 }
 
 /* styles for external links */
-.prose a[href^="http://"]:not([href^="http://www.tnfshcec.com"])::after,
-.prose a[href^="https://"]:not([href^="https://www.tnfshcec.com"])::after,
-.prose a[href^="//"]:not([href^="//www.tnfshcec.com"])::after
+.prose a[href^="http://"]:not([href^="http://tnfshcec.github.io"])::after,
+.prose a[href^="https://"]:not([href^="https://tnfshcec.github.io"])::after,
+.prose a[href^="//"]:not([href^="//tnfshcec.github.io"])::after
 {
   content: "";
   position: relative;

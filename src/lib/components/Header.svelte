@@ -130,6 +130,8 @@
               <Info class="h-4 w-4" />
               {m.about()}
             </a>
+            <!-- NOTE: GCUP CTF DEAD -->
+            <!--
             <a
               class="icon-flex hover:bg-primary/20 w-full px-4 py-2 transition-colors"
               href="https://ctf.tnfshcec.com"
@@ -137,6 +139,7 @@
               <Flag class="h-4 w-4" />
               GCUP CTF
             </a>
+            -->
 
             <hr class="text-text/20 my-2 w-full" />
 
@@ -192,9 +195,9 @@
 
 <style>
   /* styles for external links */
-  a[href^="http://"]:not([href^="http://www.tnfshcec.com"])::after,
-  a[href^="https://"]:not([href^="https://www.tnfshcec.com"])::after,
-  a[href^="//"]:not([href^="//www.tnfshcec.com"])::after {
+  a[href^="http://"]:not([href^="http://tnfshcec.github.io"])::after,
+  a[href^="https://"]:not([href^="https://tnfshcec.github.io"])::after,
+  a[href^="//"]:not([href^="//tnfshcec.github.io"])::after {
     content: "";
     position: relative;
     display: inline-block;

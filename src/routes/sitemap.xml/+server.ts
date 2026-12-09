@@ -1,7 +1,8 @@
+import { base } from "$app/paths";
 import { listSortedPosts } from "$lib/utils/posts";
 import type { RequestHandler } from "./$types";
 
-const ORIGIN = import.meta.env.ORIGIN ?? "https://www.tnfshcec.com";
+const ORIGIN = process.env.ORIGIN ?? "https://tnfshcec.github.io";
 
 const render = (): string =>
   `
@@ -10,16 +11,16 @@ const render = (): string =>
    xmlns="https://www.sitemaps.org/schemas/sitemap/0.9"
    xmlns:xhtml="https://www.w3.org/1999/xhtml">
     <url>
-        <loc>${ORIGIN}</loc>
+        <loc>${ORIGIN}${base}/</loc>
     </url>
     <url>
-        <loc>${ORIGIN}/post</loc>
+        <loc>${ORIGIN}${base}/post</loc>
     </url>
     ${listSortedPosts({ all: false })
       .map(
         (post) => `
     <url>
-         <loc>${ORIGIN + "/post/" + post.slug}</loc>
+         <loc>${ORIGIN + base + "/post/" + post.slug}</loc>
     </url>`
       )
       .join("")}

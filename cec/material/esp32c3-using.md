@@ -11,12 +11,12 @@ tags: [ESP32, 教材, 第一屆歷史資料]
 
 之前提到，ESP32 有分[很多種系列](https://www.espressif.com/en/products/modules)，
 而 ESP32-C3 是 C 系列的其中一個型號。
-因為這次用的是 C3，在[上一篇文設定開發版的地方](https://www.tnfshcec.com/post/material/esp32-intro#%E8%AE%93-arduino-ide-%E9%80%A3%E6%8E%A5-esp32)，
+因為這次用的是 C3，在[上一篇文設定開發版的地方](/post/material/esp32-intro#%E8%AE%93-arduino-ide-%E9%80%A3%E6%8E%A5-esp32)，
 開發板類型記得選 `ESP32C3 Dev Module`。
 
 **_你需要先設定好 Arduino IDE 才能繼續往下喔。
-看看[上一篇文寫的設定方法](https://www.tnfshcec.com/post/material/esp32-intro#%E9%96%8B%E5%A7%8B%E4%BD%BF%E7%94%A8-esp32)吧。
-關於 Arduino 程式的基本運作，也請看看[上一篇文的介紹](http://localhost:5173/post/material/esp32-intro#%E5%9F%BA%E7%A4%8E%E6%A6%82%E5%BF%B5)。_**
+看看[上一篇文寫的設定方法](/post/material/esp32-intro#%E9%96%8B%E5%A7%8B%E4%BD%BF%E7%94%A8-esp32)吧。
+關於 Arduino 程式的基本運作，也請看看[上一篇文的介紹](/post/material/esp32-intro#%E5%9F%BA%E7%A4%8E%E6%A6%82%E5%BF%B5)。_**
 
 ## 關於我們的 ESP32-C3
 
